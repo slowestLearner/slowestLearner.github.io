@@ -9,6 +9,6 @@ status: "Working Paper"
 # paperurl: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5070808"
 takeaway: >
   We develop a model of aggregate stock prices that jointly matches key facts about investor beliefs, portfolio choices, and market elasticity.
-# notes: |
-#   Presentations: Monash, University of Queensland, NJIT, NYU Shanghai, Fudan, ANU, Purdue, U Washington, UCSD, NUS, Singapore Management University, SHUFE, ShanghaiTech
+notes: |
+  Presentations: NBER Behavioral (Spring 2027, scheduled)
 ---
