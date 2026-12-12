@@ -10,6 +10,6 @@ status: "Working Paper"
 paperurl: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7721058"
 takeaway: >
   Mean-variance models fail to describe how institutional trade sizes and flow-induced price impact scale across stocks. We propose a simple fix to generate realistic patterns. 
-# notes: |
-#   Presentations: Monash, University of Queensland, NJIT, NYU Shanghai, Fudan, ANU, Purdue, U Washington, UCSD, NUS, Singapore Management University, SHUFE, ShanghaiTech
+notes: |
+  Presentations: Claremont McKenna College
 ---
