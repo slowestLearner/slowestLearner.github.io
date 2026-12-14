@@ -188,6 +188,7 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - AGENTS.md
   - tmp
   - vendor
 keep_files:
